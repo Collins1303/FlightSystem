@@ -19,6 +19,5 @@ public class FlightController {
         model.addAttribute("activeFlights", flights);
 
         return "index"; // This looks for index.html in the templates folder
-        int num = 10;
     }
 }
